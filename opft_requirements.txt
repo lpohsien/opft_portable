@@ -26,8 +26,8 @@ plyfile
 # gradio
 # h5py>=3.10.0
 # huggingface-hub>=0.22.0
-# imageio
-# matplotlib
+imageio
+matplotlib
 # numpy>=2.0.0
 # opencv-python
 # pandas
